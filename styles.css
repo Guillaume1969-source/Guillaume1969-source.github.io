@@ -82,6 +82,15 @@ h2 { margin-bottom: 0; font-size: clamp(38px, 4.7vw, 58px); line-height: 1.08; }
 .chips { display: flex; flex-wrap: wrap; gap: 6px; }
 .chips span { padding: 5px 7px; background: #e9eff4; color: #3e586d; font-size: 9px; font-weight: 700; }
 
+.missions { background: #eaf3fb; }
+.missions-heading { display: grid; grid-template-columns: 1fr .65fr; gap: 70px; align-items: end; margin-bottom: 48px; }
+.missions-heading h2 { max-width: 650px; }
+.missions-heading > p { max-width: 390px; margin-bottom: 4px; color: var(--muted); font-size: 12px; line-height: 1.8; }
+.missions-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+.mission-card { min-height: 230px; padding: 26px; border: 1px solid rgba(36,94,169,.12); background: white; }
+.mission-card h3 { margin: 24px 0 12px; font-family: "Manrope", sans-serif; font-size: 18px; line-height: 1.3; letter-spacing: -.4px; }
+.mission-card p { margin: 0; color: var(--muted); font-size: 12px; line-height: 1.75; }
+
 .results { padding: 100px 0; background: var(--ink); color: white; }
 .results-layout { display: grid; grid-template-columns: .75fr 1.25fr; gap: 85px; align-items: center; }
 .kicker-light { color: #80ace1; }
@@ -93,7 +102,7 @@ h2 { margin-bottom: 0; font-size: clamp(38px, 4.7vw, 58px); line-height: 1.08; }
 .metrics strong span { font-size: .55em; }
 .metrics article > span { max-width: 235px; margin-top: 14px; color: rgba(255,255,255,.62); font-size: 11px; line-height: 1.6; }
 
-.career { background: #fff; }
+.career { background: #eaf3fb; }
 .career-grid { display: grid; grid-template-columns: .72fr 1.28fr; gap: 100px; }
 .career-intro > p:last-child { max-width: 350px; margin-top: 24px; color: var(--muted); font-size: 13px; line-height: 1.8; }
 .timeline { border-top: 1px solid var(--line); }
@@ -136,6 +145,8 @@ h2 { margin-bottom: 0; font-size: clamp(38px, 4.7vw, 58px); line-height: 1.08; }
   .expertise-card:nth-child(3), .expertise-card:nth-child(4) { border-top: 1px solid var(--line); }
   .expertise-card:nth-child(3) { padding-left: 0; }
   .expertise-card:nth-child(4) { padding-right: 0; }
+  .missions-grid { grid-template-columns: 1fr 1fr; }
+  .missions-heading { gap: 50px; }
   .results-layout, .career-grid { gap: 50px; }
 }
 
@@ -165,13 +176,16 @@ h2 { margin-bottom: 0; font-size: clamp(38px, 4.7vw, 58px); line-height: 1.08; }
   .hero-tags { min-height: 64px; flex-wrap: wrap; justify-content: flex-start; gap: 8px 18px; padding-top: 13px; padding-bottom: 13px; }
   .hero-tags span { width: calc(50% - 10px); font-size: 9px; }
   .section { padding: 72px 0; }
-  .intro-grid, .training-heading { grid-template-columns: 1fr; gap: 22px; margin-bottom: 36px; }
+  .intro-grid, .missions-heading, .training-heading { grid-template-columns: 1fr; gap: 22px; margin-bottom: 36px; }
   h2 { font-size: clamp(36px, 9vw, 48px); letter-spacing: -2px; }
   .expertise-grid { grid-template-columns: 1fr; }
   .expertise-card, .expertise-card:first-child, .expertise-card:last-child, .expertise-card:nth-child(3), .expertise-card:nth-child(4) { min-height: auto; padding: 24px 0; border-right: 0; border-top: 1px solid var(--line); }
   .expertise-card:first-child { border-top: 0; }
   .line-icon { margin: 14px 0 10px; }
   .expertise-card p { min-height: auto; max-width: 420px; }
+  .missions-grid { grid-template-columns: 1fr; gap: 10px; }
+  .mission-card { min-height: auto; padding: 23px; }
+  .mission-card h3 { margin-top: 18px; }
   .results { padding: 72px 0; }
   .results-layout, .career-grid, .contact-layout { grid-template-columns: 1fr; gap: 38px; }
   .metrics article { min-height: 140px; padding: 17px; }
