@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://www.synergies-it.fr/sitemap.xml
+Sitemap: https://synergies-it.fr/sitemap.xml
