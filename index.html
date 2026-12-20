@@ -54,6 +54,7 @@
         <nav id="navigation" class="navigation" aria-label="Navigation principale">
           <a href="#expertises">Expertises</a>
           <a href="#missions">Missions</a>
+          <a href="#solutions-logicielles">Solutions logicielles</a>
           <a href="#parcours">Parcours</a>
           <a href="#formations">Formations</a>
           <a class="nav-contact" href="mailto:guillaume.poupa@synergies-it.fr">Échanger</a>
@@ -180,6 +181,30 @@
         </div>
       </section>
 
+      <section class="partners section" id="solutions-logicielles" aria-labelledby="partners-title">
+        <div class="wrap">
+          <div class="partners-heading">
+            <p class="kicker"><span></span> Écosystème partenaires</p>
+            <h2 id="partners-title">Partenaire revendeur de solutions logicielles adaptées à vos besoins de protection cyber et à des coûts maîtrisés</h2>
+          </div>
+          <div class="partners-grid" aria-label="Logos des partenaires logiciels">
+            <button class="partner-logo" type="button" data-partner="ESET" aria-haspopup="dialog"><img src="assets/partners/eset.png" alt="Logo ESET" /></button>
+            <button class="partner-logo" type="button" data-partner="Mailinblack" aria-haspopup="dialog"><img src="assets/partners/mailinblack.png" alt="Logo Mailinblack" /></button>
+            <button class="partner-logo" type="button" data-partner="Acronis" aria-haspopup="dialog"><img src="assets/partners/acronis.png" alt="Logo Acronis" /></button>
+            <button class="partner-logo" type="button" data-partner="Keeper" aria-haspopup="dialog"><img src="assets/partners/keeper.png" alt="Logo Keeper" /></button>
+            <button class="partner-logo" type="button" data-partner="Sekost" aria-haspopup="dialog"><img src="assets/partners/sekost.png" alt="Logo Sekost by YesWeHack" /></button>
+            <button class="partner-logo" type="button" data-partner="Altaro" aria-haspopup="dialog"><img src="assets/partners/altaro.png" alt="Logo Altaro VM Backup" /></button>
+            <button class="partner-logo" type="button" data-partner="Cloudiway" aria-haspopup="dialog"><img src="assets/partners/cloudiway.png" alt="Logo Cloudiway" /></button>
+            <button class="partner-logo" type="button" data-partner="Synology" aria-haspopup="dialog"><img src="assets/partners/synology.png" alt="Logo Synology" /></button>
+            <button class="partner-logo" type="button" data-partner="Wasabi" aria-haspopup="dialog"><img src="assets/partners/wasabi.png" alt="Logo Wasabi" /></button>
+            <button class="partner-logo" type="button" data-partner="Youtrust" aria-haspopup="dialog"><img src="assets/partners/yourust.png" alt="Logo Youtrust" /></button>
+            <button class="partner-logo" type="button" data-partner="TSplus" aria-haspopup="dialog"><img src="assets/partners/tsplus.png" alt="Logo TSplus" /></button>
+            <button class="partner-logo" type="button" data-partner="Signitic" aria-haspopup="dialog"><img src="assets/partners/signitic.png" alt="Logo Signitic" /></button>
+            <button class="partner-logo" type="button" data-partner="Microsoft 365" aria-haspopup="dialog"><img src="assets/partners/m365.png" alt="Logo Microsoft 365" /></button>
+          </div>
+        </div>
+      </section>
+
       <section class="results">
         <div class="wrap results-layout">
           <div class="results-heading">
@@ -256,6 +281,23 @@
           </div>
         </div>
       </section>
+
+      <dialog class="partner-dialog" id="partner-dialog" aria-labelledby="partner-dialog-title">
+        <div class="partner-dialog-inner">
+          <button class="dialog-close" type="button" aria-label="Fermer">×</button>
+          <p class="kicker"><span></span> Solution partenaire</p>
+          <h2 id="partner-dialog-title">Informations & devis</h2>
+          <p class="partner-dialog-intro" id="partner-dialog-intro">Présentez-nous vos besoins pour recevoir une proposition adaptée.</p>
+          <form class="partner-form" id="partner-form">
+            <input type="hidden" name="partner" id="partner-name" />
+            <label>Nom et prénom<input type="text" name="name" required autocomplete="name" /></label>
+            <label>Adresse e-mail<input type="email" name="email" required autocomplete="email" /></label>
+            <label>Organisation<input type="text" name="organisation" autocomplete="organization" /></label>
+            <label>Votre besoin<textarea name="message" rows="4" required placeholder="Objectif, contexte, contraintes budgétaires..."></textarea></label>
+            <button class="button button-dark" type="submit">Envoyer la demande <span aria-hidden="true">↗</span></button>
+          </form>
+        </div>
+      </dialog>
     </main>
 
     <footer class="footer">
